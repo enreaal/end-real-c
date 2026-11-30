@@ -1,1 +1,1 @@
-{"functions":{"api/index.js":{"includeFiles":"9BF6840C-FAD8-4B9F-95FC-58A5B68DFC2A.jpeg"}},"routes":[{"src":"/.*","dest":"/api/index.js"}]}
+{"functions":{"api/index.js":{"includeFiles":"{*.jpeg,*.mp3}"}},"routes":[{"src":"/.*","dest":"/api/index.js"}]}
